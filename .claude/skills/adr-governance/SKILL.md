@@ -22,7 +22,5 @@ description: Create, validate, and supersede categorized ADRs with immutable-mai
 ## Validate
 
 ```sh
-pwsh -NoProfile -File ../adr-governance/scripts/Test-Adr.ps1
+python3 scripts/validate-adrs.py
 ```
-
-It needs a clone of <https://github.com/kothar-hq/adr-governance> next to this repository. Add `-TargetBranch main` to see what the pull request will say. CI runs the same check.
