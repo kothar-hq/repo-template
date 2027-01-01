@@ -21,8 +21,10 @@ Or run checks directly:
 
 ```sh
 npx -y markdownlint-cli@0.50.0 --dot '**/*.md'
-python3 scripts/validate-adrs.py
+pwsh -NoProfile -File ../adr-governance/scripts/Test-Adr.ps1
 ```
+
+The ADR check needs a clone of [adr-governance](https://github.com/kothar-hq/adr-governance) next to this repository, and PowerShell 7.4 or later. `make adr-validate` runs it too. CI needs neither.
 
 ## Ad-hoc markdownlint adoption
 
