@@ -30,3 +30,4 @@ ADRs capture significant decisions. They explain why, not just what.
 | --- | --- | --- | --- | --- |
 | Operational | [OP-0001](operational/OP-0001-record-architecture-decisions.md) | Record architecture decisions | Accepted | 2026-11-25 |
 | Operational | [OP-0002](operational/OP-0002-the-shared-adr-governance-action-checks-adrs.md) | The shared adr-governance action checks the ADRs | Accepted | 2027-01-01 |
+| Operational | [OP-9999](operational/OP-9999-throwaway-proof.md) | Throwaway proof | Proposed | 2027-01-01 |
