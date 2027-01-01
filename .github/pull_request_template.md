@@ -19,7 +19,7 @@ What changed and why?
 ## Testing
 
 - [ ] `npx -y markdownlint-cli@0.50.0 --dot '**/*.md'`
-- [ ] `python3 scripts/validate-adrs.py` (if ADRs touched)
+- [ ] ADR check passes (if ADRs touched)
 - [ ] Unit tests:
 - [ ] Other:
 
